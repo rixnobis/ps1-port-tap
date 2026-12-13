@@ -3672,7 +3672,7 @@
 			)
 		)
 	)
-	(gr_text "PS1 PORT TAP  rev A"
+	(gr_text "PS1 PORT TAP  rev B"
 		(at 120 102.4 0)
 		(layer "F.SilkS")
 		(uuid "62f7816d-70d5-460a-8665-dd035278cfd9")

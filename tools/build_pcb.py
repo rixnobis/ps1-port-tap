@@ -208,7 +208,7 @@ def place():
     for i, n in enumerate(order):
         silk(board, SHORT[n], col_x(i), J3_Y + PITCH + 3.0, 0.8, angle=90, thick=0.15)
     silk(board, "LA", J3_X0 - 3.0, J3_Y + PITCH / 2, 1.0)
-    silk(board, "PS1 PORT TAP  rev A", W / 2, 2.4, 1.0)
+    silk(board, "PS1 PORT TAP  rev B", W / 2, 2.4, 1.0)
 
     # back silk: the full pinout, so a cut cable can be wired from the board alone
     lines = ["PS1 PAD/MEMCARD PORT", "1 DAT  data from dev", "2 CMD  data to dev",
